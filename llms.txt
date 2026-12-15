@@ -1,6 +1,6 @@
 # Daniel Yugar
 
-> Daniel Yugar, ingeniero de software y gestor de proyectos en Santa Cruz, Bolivia. 13 años en telecomunicaciones, banca, seguros y petróleo. Fundador de Hekanex: agentes de IA para WhatsApp conectados a Odoo y al SIAT.
+> Daniel Yugar, ingeniero de software y gestor de proyectos en Santa Cruz, Bolivia. 13 años en telecomunicaciones, banca, seguros e hidrocarburos. Fundador de Hekanex: agentes de IA para WhatsApp conectados a Odoo y al SIAT.
 
 ## Páginas
 - Casos: https://danielyugar.github.io/trabajo/pulsechat.html, /trabajo/siat.html, /trabajo/odoo.html, /trabajo/presence.html
@@ -27,7 +27,7 @@
 - Presence: correo con el dominio propio del negocio, administrado por WhatsApp.
 
 ## Trayectoria
-- MC4 S.R.L., desarrollador senior (2020-2025): sistemas para petrolera, seguros, banca y transferencias interbancarias.
+- MC4 S.R.L., desarrollador senior (2020-2025): sistemas para hidrocarburos, seguros, banca y transferencias interbancarias.
 - KIEV S.R.L. (2017-2020): plataformas para Tigo Money y backoffice de Entel Prontis.
 - Micrium, Cambridge College, B-Tree, MyApps, KIEV (2013-2017).
 
