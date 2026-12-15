@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>siat conectado · caso · Daniel Yugar</title>
+<meta name="description" content="emisión de facturas ante impuestos nacionales de bolivia desde el mismo flujo de atención. el agente arma la factura; una persona la revisa y la emite.">
+<meta name="google-site-verification" content="gKUHvdh5IyViS8wilj3HpSq5l9sBuCmxjFLa-f9HoIo">
+<link rel="canonical" href="https://danielyugar.github.io/trabajo/siat.html">
+<meta name="author" content="Daniel Yugar"><meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#1240E0"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231240E0'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='30' fill='white' text-anchor='middle'%3Edy.%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="article"><meta property="og:locale" content="es_BO">
+<meta property="og:title" content="siat conectado · caso · Daniel Yugar"><meta property="og:description" content="emisión de facturas ante impuestos nacionales de bolivia desde el mismo flujo de atención. el agente arma la factura; una persona la revisa y la emite."><meta property="og:url" content="https://danielyugar.github.io/trabajo/siat.html">
+<meta property="og:image" content="https://danielyugar.github.io/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="text/plain" href="https://danielyugar.github.io/llms.txt" title="llms.txt">
+
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css">
+<script>try{const t=localStorage.getItem("tema");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head><body>
+<nav><div class="w"><a href="/" style="text-decoration:none;color:var(--ink)"><b>dy.</b></a><span style="margin-right:auto"></span><a href="/#lineas">cómo trabajo</a><a href="/#proyectos">proyectos</a><a href="/#trayectoria">trayectoria</a><a href="/#stack">stack</a><a href="/cv.pdf">cv (pdf)</a><a href="/#contacto">contacto</a><button id="tg" aria-label="cambiar tema">◐</button></div></nav>
+<main class="case"><section style="border:0;padding-top:32px"><div class="w">
+<a class="back" href="/#proyectos">← proyectos</a>
+<p class="mono" style="color:var(--acc)">p/02 · facturación electrónica</p><h1>siat conectado</h1><p class="lead" style="color:var(--mute);max-width:62ch">emisión de facturas ante impuestos nacionales de bolivia desde el mismo flujo de atención. el agente arma la factura; una persona la revisa y la emite.</p>
+<div class="kv"><div><b>java spring boot</b><span>servicio de facturación</span></div><div><b>siat · sin bolivia</b><span>emisión en línea</span></div><div><b>revisión humana</b><span>antes de emitir</span></div></div>
+<figure class="fig"><div class="mono"><span>fig. 3 · siat conectado</span><span>esquema</span></div><svg viewBox="0 0 560 230" role="img" aria-label="fig. 3 · siat conectado"><path class="ln" id="p18790387993600" d="M120 115 C140 115 140 115 160 115"/><circle class="dt" r="4"><animateMotion dur="2.4s" repeatCount="indefinite" begin="0.0s"><mpath href="#p18790387993600"/></animateMotion></circle><path class="ln" id="p18790387993601" d="M270 115 C290 115 290 115 310 115"/><circle class="dt" r="4"><animateMotion dur="2.7s" repeatCount="indefinite" begin="0.5s"><mpath href="#p18790387993601"/></animateMotion></circle><path class="ln" id="p18790387993602" d="M420 115 C435 115 435 115 450 115"/><circle class="dt" r="4"><animateMotion dur="3.0s" repeatCount="indefinite" begin="1.0s"><mpath href="#p18790387993602"/></animateMotion></circle><path class="ln" id="p18790387993603" d="M500 135 C432 135 432 175 365 175"/><circle class="dt" r="4"><animateMotion dur="3.3s" repeatCount="indefinite" begin="1.5s"><mpath href="#p18790387993603"/></animateMotion></circle><rect class="bx" x="10" y="95" width="110" height="40" rx="5"/><text class="" x="65.0" y="120" text-anchor="middle">conversación</text><rect class="bx hi" x="160" y="95" width="110" height="40" rx="5"/><text class="on" x="215.0" y="120" text-anchor="middle">agente ia</text><rect class="bx" x="310" y="95" width="110" height="40" rx="5"/><text class="" x="365.0" y="120" text-anchor="middle">revisión</text><rect class="bx" x="450" y="95" width="100" height="40" rx="5"/><text class="" x="500.0" y="120" text-anchor="middle">siat</text><rect class="bx" x="310" y="175" width="110" height="40" rx="5"/><text class="" x="365.0" y="200" text-anchor="middle">cliente</text></svg></figure>
+<h2>el problema</h2><p>emitir una factura implica pasar los datos del chat a otro sistema, a mano, con riesgo de errores en el nit, el monto o el detalle.</p><h2>la solución</h2><p>un servicio en java spring boot conectado al siat. el agente toma los datos de la conversación y deja la factura lista; una persona la confirma y el sistema la emite y la envía al cliente.</p>
+<h2>decisiones de diseño</h2><ul class="edu"><li>emitir siempre requiere una persona: la ia prepara, no firma</li><li>los códigos del siat se renuevan solos antes de vencer</li><li>los eventos de contingencia quedan registrados para regularizar después</li></ul>
+<h2>stack</h2><div class="chips"><span>java spring boot</span><span>postgresql</span><span>docker</span><span>kubernetes</span></div>
+<p style="margin-top:48px"><a class="lk" href="/trabajo/odoo.html">siguiente: conector odoo <span class="a">→</span></a></p>
+</div></section></main>
+<footer id="contacto"><div class="w">
+<h2>¿tenés un proceso que hoy se hace a mano?</h2><p>escribime y lo vemos juntos.</p>
+<div class="cta"><a class="btn p" href="mailto:dyugar@hekanex.com">dyugar@hekanex.com</a><a class="btn" href="https://www.linkedin.com/in/daniel-yugar">linkedin <span class="a">↗</span></a><a class="btn" href="https://hekanex.com">hekanex.com <span class="a">↗</span></a><a class="btn" href="/cv.pdf">cv (pdf) <span class="a">↓</span></a></div>
+<p class="note"><a href="#">volver arriba ↑</a></p>
+</div></footer>
+<script src="/js/site.js"></script></body></html>
