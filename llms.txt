@@ -9,8 +9,8 @@
 - GitHub: https://github.com/danielyugar
 
 ## Hoy
-- Lead Solutions Architect y fundador de Hekanex (desde marzo de 2026): plataforma de atención, cobro y facturación por WhatsApp con agentes de IA.
-- Senior Software Architect en Rocaz Soluciones (desde octubre de 2025).
+- Lead Solutions Architect y fundador de Hekanex (desde abril de 2025): plataforma de atención, cobro y facturación por WhatsApp con agentes de IA.
+- Senior Software Architect en Rocaz Soluciones (desde septiembre de 2025).
 
 ## Proyectos
 - PulseChat: atención por WhatsApp multiempresa, agentes de IA con herramientas y un humano que puede tomar la conversación.
