@@ -12,6 +12,10 @@
 - LinkedIn: https://www.linkedin.com/in/daniel-yugar
 - GitHub: https://github.com/danielyugar
 
+## Fortalezas
+- Ingeniería de IA: agentes con herramientas sobre sistemas reales, RAG con embeddings y umbral de confianza, evaluación en sombra, compuerta de comportamiento antes de desplegar, aprobación humana y control del gasto en tokens.
+- Gestión de proyectos: cada iniciativa como PRD (99 a la fecha) con criterio de hecho; equipos de hasta 4 personas en sistemas críticos; Scrum, Kanban, formación PMI y Lean; entregas verificadas en producción.
+
 ## Hoy
 - Lead Solutions Architect y fundador de Hekanex (desde abril de 2025): plataforma de atención, cobro y facturación por WhatsApp con agentes de IA.
 - Senior Software Architect en Rocaz Soluciones (desde septiembre de 2025).
